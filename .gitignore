@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Rust
+backend/target/
+backend/todos.db
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+e2e/node_modules/
+e2e/reports/
+
+# Misc
+*.log
